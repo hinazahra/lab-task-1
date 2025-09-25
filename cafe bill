@@ -1,0 +1,27 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    flaot espressoPrice=200,
+    float lattePrice=250,
+    float cappuccinoPrice=300;
+    int espressoQty, latteQty, cuppuccinoQty;
+    float *pEspresso=&espresso, *platte=&latte, *pCappuccino=&cappuccino;
+    int *pqEspresso=&pqEspresso, *pqLatte= &qlatte, *pqCappuccino=&qCappino;
+    float total, *pTotal=&total;
+    cout<<"esspresso(200)- how many cups?";
+    cin>>*pqEspresso;
+    coutr<<"latte(250) _ how many cups?";
+    cin>>pqLatte;
+    cout<<"pqCappuccino (3000 - how many cups?";
+    cin>>pqCappuccino;
+    
+    float costEspreeso = (*pqEspresso)* (*pqEspresso);
+    float costLatte+(*pqLatte) * (*pLatte);
+    float costCappuccino = (*pqCappuccino)* (*pCappuccino);
+    *pTotal =costEspresso + costLatte + costCappuccino;
+    cout<< "\n--- your coffe bill ---\n";
+    cout << Espresso "<< * pqEspresso"<< cups ="<< costEspresso<< endl;
+
+    return 0;
+}
